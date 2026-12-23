@@ -1,0 +1,15 @@
+# One instruction for every record.
+name = "close-the-lid"
+
+[data]
+dataset = "demo/close-the-lid"
+prompt_source = "fixed"
+instruction = "Close the lid."
+units = "metres and radians, gripper 0 (open) to 1 (closed)"
+
+[training]
+steps = 400
+batch_size = 64
+learning_rate = 0.1
+warmup_steps = 20
+gpus = 8

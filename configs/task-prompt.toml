@@ -1,0 +1,14 @@
+# The prompt comes from each record, so there is no instruction here.
+name = "pick-and-place"
+
+[data]
+dataset = "demo/pick-and-place"
+prompt_source = "task"
+units = "metres and radians, gripper 0 (open) to 1 (closed)"
+
+[training]
+steps = 400
+batch_size = 64
+learning_rate = 0.1
+warmup_steps = 20
+gpus = 8
